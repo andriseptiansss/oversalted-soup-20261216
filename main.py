@@ -1,3 +1,4 @@
+# Save the Oversalted Soup — writes the entry text to /output.
 import os
 
 TEXT = """1. Ladle a third of the soup, about 1 litre, into a jug. Don't bin it. Fridge it, thin it 1:1 with water tomorrow.
